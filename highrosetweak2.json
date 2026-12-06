@@ -3,7 +3,7 @@
   "description": "Pathetic and dark, but still pink.",
   "authors": [
     {
-      "name": "Dimu",
+      "name": "Dimu (+makk :3)",
       "id": "1275796154717573122"
     }
   ],
@@ -145,7 +145,7 @@
       "#594046"
     ],
     "REDESIGN_BUTTON_TERTIARY_BACKGROUND": [
-      "#5E4123"
+      "#5F2332"
     ],
     "REDESIGN_CHAT_INPUT_BACKGROUND": [
       "#28161B"
@@ -338,13 +338,13 @@
       "#28161B"
     ],
     "REDESIGN_BUTTON_TERTIARY_PRESSED_BACKGROUND": [
-      "#513519"
+      "#50192D"
     ],
     "REDESIGN_BUTTON_TERTIARY_TEXT": [
-      "#FFDCBE"
+      "#FFBED2"
     ],
     "REDESIGN_BUTTON_TERTIARY_PRESSED_TEXT": [
-      "#FFDCBE"
+      "#FFBED2"
     ],
     "TEXT_OVERLAY_LIGHT": [
       "#FFD9E0"
@@ -395,13 +395,13 @@
       "#FFD9E0"
     ],
     "BUTTON_TERTIARY_BACKGROUND": [
-      "#5E4123"
+      "#5F2332"
     ],
     "BUTTON_TERTIARY_TEXT": [
-      "#fab9cd"
+      "#FAB9CD"
     ],
     "BUTTON_TERTIARY_BACKGROUND_ACTIVE": [
-      "#5e2332"
+      "#5E2332"
     ],
     "INTERACTIVE_ICON_DEFAULT": [
       "#FFD9E0"
