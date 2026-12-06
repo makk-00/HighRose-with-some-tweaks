@@ -31,7 +31,7 @@
       "#EFDEE1"
     ],
     "INTERACTIVE_ACTIVE": [
-      "#FFFFFF"
+      "#EFDEE1"
     ],
     "INTERACTIVE_MUTED": [
       "#524447"
@@ -166,7 +166,7 @@
       "#1E0F13"
     ],
     "TEXT_LINK": [
-      "#EF8FA8"
+      "#00B0f4"
     ],
     "TEXT_BRAND": [
       "#FFB1C3"
@@ -181,7 +181,7 @@
       "#EDBD92"
     ],
     "REDESIGN_CHANNEL_NAME_TEXT": [
-      "#efdee1"
+      "#EFDEE1"
     ],
     "REDESIGN_CHANNEL_NAME_MUTED_TEXT": [
       "#D6C2C5"
